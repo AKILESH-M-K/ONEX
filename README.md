@@ -1,3 +1,28 @@
+# ONEX — Security Operations Center Lab
+
+ONEX is an educational SOC lab configured on the XORCISM platform to evaluate security-management workflows in an isolated environment.
+
+**Project scope:** asset inventory and business impact analysis (BIA), cyber threat intelligence (CTI), governance, NIST SP 800-53 controls, compliance, authorized security-assessment workflows, and vulnerability management.
+
+## Project guide
+
+- [ONEX lab overview and module evaluation](docs/ONEX-LAB.md)
+- [Kali Linux setup and runtime notes](docs/ONEX-RUNTIME.md)
+- [Upstream installation instructions](SETUP.MD)
+- [Upstream security guidance](SECURITY.md)
+
+## Status and evidence
+
+The lab is a learning and evaluation environment, not a production SOC or a compliance certification. Module-level conclusions require evidence; selecting a module or importing reference data does not establish operational effectiveness. The upstream application source and the lab database state are separate.
+
+Private assessment reports, original screenshots, databases, account information, credentials and any organization-specific records are intentionally excluded from this public repository. A separately approved, redacted evidence package can be shared with authorized reviewers.
+
+## Attribution
+
+ONEX is a configuration and evaluation project built on [XORCISM-AI/XORCISM](https://github.com/XORCISM-AI/XORCISM). The underlying platform is not authored by the ONEX lab project. The original upstream README is retained below, including its licensing notice. Confirm applicable upstream and third-party redistribution terms before publishing or distributing copies.
+
+---
+
 # XORCISM — Open Unified Cybersecurity Management Platform
 
 > **Global Cyber Risk Exposure.** One self-hosted platform to manage assets,

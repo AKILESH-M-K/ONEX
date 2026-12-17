@@ -153,3 +153,20 @@ desktop.ini
 .vscode/
 *.swp
 *~
+
+# ONEX local lab: keep instance data and unpublished evidence out of version control
+**/XORCISM_databases/
+*.db-journal
+*.sqlite-journal
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db.bak
+*.sqlite.bak
+*.sqlite3.bak
+*.db.backup*
+*.sqlite.backup*
+*.sqlite3.backup*
+/private-evidence/
+/local-assessment/
+/local-backups/
