@@ -153,3 +153,17 @@ desktop.ini
 .vscode/
 *.swp
 *~
+
+# Local assessment data and secrets
+node_modules/
+.env
+.env.*
+*.db
+*.db-*
+*.db.*
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*backup*/
+XORCISM_databases/
